@@ -74,6 +74,7 @@ download: s3://my-ec2-demo-bucket2026/test.txt to ./downloaded.txt
 [ec2-user@ip-172-31-5-101 ~]$ cat downloaded.txt
 Hello from EC2!
 ```
+![EC2 S3 Terminal Output](terminal-output.png)
 
 ## Key Takeaway
 
