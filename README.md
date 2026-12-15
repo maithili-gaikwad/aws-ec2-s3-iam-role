@@ -75,7 +75,6 @@ download: s3://my-ec2-demo-bucket2026/test.txt to ./downloaded.txt
 Hello from EC2!
 ```
 ![EC2 S3 Terminal Output](terminal-output.png)
-
 ## Key Takeaway
 
 By attaching an **IAM Role** to the EC2 instance, the AWS CLI automatically fetches short-lived, auto-rotating credentials from EC2's Instance Metadata Service (IMDS). This keeps the S3 bucket completely private while avoiding hardcoded AWS access keys on the server.
